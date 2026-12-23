@@ -60,14 +60,6 @@ pip install torch diffusers transformers accelerate numpy matplotlib scikit-imag
 jupyter notebook normal_vs_watermarked.ipynb
 ```
 
-Run the cells in order. The first cell installs packages the notebook does not import (`daam`, spaCy), so you can skip it.
-
-## Limitations and next steps
-
-- Results come from one prompt and one seed. Repeat across many prompts, seeds and ring radii.
-- Watermark **detection** (DDIM inversion and key matching) is not in this notebook yet.
-- Run the heatmap comparison for `zeros` and `ring` keys too.
-- Test robustness to JPEG compression, cropping, rotation and noise.
 
 ## References
 
